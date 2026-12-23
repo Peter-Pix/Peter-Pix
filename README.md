@@ -2,46 +2,49 @@
 
 **I build tools that run on the hardware you already own.**
 
-Most AI projects assume a 4090 and 64 GB of RAM. I ship on an 8 GB MacBook Air — cloud models where it makes sense, local-first where privacy matters. That constraint is the whole point: **if it runs on my machine, it runs on yours.**
+Everyone else assumes a 4090 and 64 GB of RAM. I ship from an 8 GB MacBook Air — cloud models where it's cheaper, local-first where it's not your data to hand over. Not a flex. A design brief, and the reason whatever I built works on your machine too.
+
+Everything below is public repo + running app, not a roadmap.
 
 ---
 
-### What I'm building
+### Open source
 
-**[Downloads-Folder-Brain](https://github.com/Peter-Pix/Downloads-Folder-Brain)** · `SwiftUI · Python · Ollama`
-Local-first AI file manager for macOS. Your Downloads folder organizes itself — semantic search over sqlite-vec, nothing ever leaves the machine.
+**[devdeck](https://github.com/Peter-Pix/devdeck)** · `Next.js · TypeScript · MIT` · `npx @peterpix/devdeck`
+Every local dev app you own, on one deck. Point it at a folder — it finds each project with a `dev` script, shows what's live on which port, starts and stops whole process trees, streams logs over SSE. No registry, no config file, no database, no telemetry. CI on Node 22/24.
 
-**[devdeck](https://github.com/Peter-Pix/devdeck)** · `Next.js · TypeScript`
-Every local dev app you own, on one deck. Point it at a folder — it finds every project with a `dev` script, shows what's running on which port, starts and stops them with one click, streams the logs. No registry, no config file, no database.
+**[kasparov-playchess](https://github.com/Peter-Pix/kasparov-playchess)** · `Next.js · Stockfish 19 WASM · Ollama`
+Play chess against a real engine that has a personality. Not simulated moves — actual Stockfish 19 evaluating the actual position. Kašparov runs on a communication scheduler: cooldowns, a rolling average of how fast you play, and silence as a valid answer. He only speaks when the position gives him something to say.
 
-**[kasparov-playchess](https://github.com/Peter-Pix/kasparov-playchess)** · `Next.js · Stockfish WASM · LLM`
-Play chess against a real engine that has a personality, a tempo and a memory. Kašparov doesn't comment on every move. Sometimes he's silent. When he speaks, it's about the actual position.
+**[Downloads-Folder-Brain](https://github.com/Peter-Pix/Downloads-Folder-Brain)** · `SwiftUI · Python · Ollama · sqlite-vec`
+Your Downloads folder reorganizes itself: renamed from content, filed into `~/Downloads/Brain/<Category>/`, tagged with native Finder tags, embedded for natural-language search. Every move logged and reversible. Zero network calls. Working MVP — the daemon is solid, the SwiftUI frontend is a thin shell over its REST API.
 
 **[OllamaWebBuilder](https://github.com/Peter-Pix/OllamaWebBuilder)** · `Ollama · Browser-only`
-Chat with a local model, generate and preview web apps in real time. No backend, no accounts, no telemetry.
+Chat with a local model, generate web apps, preview them live. No backend, no accounts, no telemetry.
 
 ---
 
-### Czech rap scene infrastructure
+### Czech & Slovak rap scene
 
-**[rap-engine](https://github.com/Peter-Pix/rap-engine)** — knowledge graph of the Czech & Slovak rap scene. 1,700+ entities, 5,600+ relations across artists, albums, tracks, labels, producers, cities. Live at **[4rap.cz](https://4rap.cz)**.
-
-**[4rap-studio](https://github.com/Peter-Pix/4rap-studio)** — 4Bars lyric studio and 4Flow rhythm visualizer.
+**[rap-engine](https://github.com/Peter-Pix/rap-engine)** → live at **[4rap.cz](https://4rap.cz)**
+The knowledge graph I actually use, as a rapper. **15 336 entities and 66 344 typed relations** across 12 284 tracks, 1 007 albums, 587 artists, 373 producers, 638 sourced claims, 145 labels, 116 genres, 83 interviews. D3-force graph map with precomputed layout, full-text search answering in under 100 ms, read/write REST API. Still growing weekly — the latest commit was SEO metadata for labels, genres and locations.
 
 ---
 
 ### Writing
 
-**[architecture-of-mind](https://github.com/Peter-Pix/architecture-of-mind)** — a book-length investigation of how the mind works. 53 chapters, 39 claims graded by evidence strength, 12 hypotheses, 6 proposed experiments. Every claim carries its counterargument.
+**[architecture-of-mind](https://github.com/Peter-Pix/architecture-of-mind)** · `Vite + React · CC-BY-4.0`
+*Dostrkaný* — a book about which direction your thoughts push you, and how to turn it around. **32 chapters across 8 parts, 61 000 words**, built on **108 claims** — each graded A–E by evidence strength (21 A, 55 B, 18 C, 14 D), each published with its counterargument attached. **18 hypotheses, 8 proposed experiments, 48 sources.** The rule I hold myself to: my own idea is a hypothesis, never a fact. Content is JSON/Markdown, the site is only a reader.
 
 ---
 
 ### How I work
 
-- **Constraint over hardware.** 8 GB RAM is a design brief, not an excuse.
-- **Local-first by default.** Data stays where it belongs unless there's a reason to move it.
-- **Open source for tools, closed for client work.**
-- **Ship the demo, not the roadmap.** A 30-second GIF beats a 3,000-word README.
+- **Constraint as a design brief.** 8 GB is the machine most people actually have. If it doesn't fit there, it's not finished.
+- **Local-first by default.** Data moves when there's a stated reason, not by default.
+- **Own the backend.** Base44 out, Hono + SQLite + scrypt in. Nobody gets to shut my product down.
+- **Ship the thing that runs.** The live link and the numbers in here beat any description of what it's going to be.
+- **Open for tools, closed for client work.**
 
 ---
 
