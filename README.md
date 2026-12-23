@@ -1,4 +1,4 @@
-# Pete Piskáček <sub>aka Willy Tea</sub>
+# Petr Piskáček
 
 **I build tools that run on the hardware you already own.**
 
