@@ -8,11 +8,11 @@ Most AI projects assume a 4090 and 64 GB of RAM. I ship on an 8 GB MacBook Air �
 
 ### What I'm building
 
-**[launchpad](https://github.com/Peter-Pix/launchpad)** · `TypeScript`
-Zero-config launcher for every local dev app on your machine. Point it at a folder, it auto-discovers projects with a dev script. One-click start/stop, live logs, workspaces. No registry, no config file.
-
 **[Downloads-Folder-Brain](https://github.com/Peter-Pix/Downloads-Folder-Brain)** · `SwiftUI · Python · Ollama`
 Local-first AI file manager for macOS. Your Downloads folder organizes itself — semantic search over sqlite-vec, nothing ever leaves the machine.
+
+**[devdeck](https://github.com/Peter-Pix/devdeck)** · `Next.js · TypeScript`
+Every local dev app you own, on one deck. Point it at a folder — it finds every project with a `dev` script, shows what's running on which port, starts and stops them with one click, streams the logs. No registry, no config file, no database.
 
 **[kasparov-playchess](https://github.com/Peter-Pix/kasparov-playchess)** · `Next.js · Stockfish WASM · LLM`
 Play chess against a real engine that has a personality, a tempo and a memory. Kašparov doesn't comment on every move. Sometimes he's silent. When he speaks, it's about the actual position.
